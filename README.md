@@ -2,6 +2,8 @@
 
 Pipeline em Python para conversao, suavizacao gaussiana e binarizacao de imagens utilizando OpenCV e NumPy, desenvolvido como desafio pratico de Visao Computacional no modulo 3 da Formacao Machine Learning Specialist da Digital Innovation One (DIO).
 
+![Resultado](resultado_comparativo.png)
+
 ## Visao geral
 
 O projeto demonstra a aplicacao de tecnicas fundamentais de Processamento Digital de Imagens (PDI) para segmentacao de objetos e primeiro plano atraves de limiarizacao (thresholding). A partir de uma imagem colorida de entrada, o pipeline realiza a transformacao do espaco de cor, atenua componentes de alta frequencia para reducao de ruidos e aplica a binarizacao direta e invertida, gerando uma composicao comparativa 2x2.
